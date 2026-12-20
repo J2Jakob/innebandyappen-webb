@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="blue" x2=".8" y2="1">
+      <stop stop-color="#35baff"/>
+      <stop offset=".6" stop-color="#1667ff"/>
+      <stop offset="1" stop-color="#1343ce"/>
+    </linearGradient>
+    <mask id="holes">
+      <circle cx="37" cy="31" r="20" fill="white"/>
+      <g fill="black" transform="rotate(12 37 31)">
+        <circle cx="37" cy="31" r="4.7"/>
+        <ellipse cx="37" cy="17.5" rx="4.2" ry="3.1"/>
+        <ellipse cx="50" cy="27" rx="3.1" ry="4.2"/>
+        <ellipse cx="45" cy="42" rx="4.2" ry="3.1" transform="rotate(-36 45 42)"/>
+        <ellipse cx="29" cy="42" rx="4.2" ry="3.1" transform="rotate(36 29 42)"/>
+        <ellipse cx="24" cy="27" rx="3.1" ry="4.2"/>
+      </g>
+    </mask>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#blue)"/>
+  <path d="M5 32l10-4v5zm3 10 8-5 2 5zm8 8 5-6 4 4z" fill="#bff4ff"/>
+  <rect width="64" height="64" fill="white" mask="url(#holes)"/>
+</svg>
