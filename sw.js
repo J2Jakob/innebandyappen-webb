@@ -1,7 +1,7 @@
 // Starts the installed app quickly and offline. Pages are read from the
 // network first, so a new version shows at once; hashed assets never change.
 // Data from Supabase is never cached here.
-const CACHE = "innebandykollen-v1";
+const CACHE = "innebandykollen-v2";
 const scope = new URL(self.registration.scope);
 
 self.addEventListener("install", (e) => {
