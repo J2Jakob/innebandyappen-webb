@@ -1,0 +1,1 @@
+function u(n,a="Totalt"){const t=n.stats||{},o=t.home||[],r=t.away||[],[p,c,f,d,s,m,e]=a==="Hemma"?o:a==="Borta"?r:o.map((h,l)=>(h??0)+(r[l]??0));return{m:p,w:c,d:f,l:d,g:s,f:m,ot:e,diff:s-m,points:a==="Hemma"?t.hp:a==="Borta"?t.ap:t.points}}export{u as r};
